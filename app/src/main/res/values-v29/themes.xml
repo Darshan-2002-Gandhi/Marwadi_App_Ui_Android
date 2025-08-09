@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+        <style name="Theme.mu" parent="Theme.Material3.Light.NoActionBar">
+                <!-- Primary colors -->
+                <item name="colorPrimary">@color/my_primary</item>
+                <item name="colorPrimaryVariant">@color/my_primary_variant</item>
+                <item name="colorOnPrimary">@color/my_primary</item>
+
+                <!-- Background color -->
+                <item name="android:windowBackground">#F5F5F5</item>
+
+                <!-- Prevent system dark mode -->
+                <item name="android:forceDarkAllowed">false</item>
+        </style>
+</resources>
